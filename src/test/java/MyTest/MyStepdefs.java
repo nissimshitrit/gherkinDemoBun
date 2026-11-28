@@ -8,6 +8,7 @@ import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import io.cucumber.java.gl.Cando;
 import io.cucumber.java.gl.Dado;
+import org.junit.Assert;
 
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertTrue;
@@ -232,6 +233,7 @@ public class MyStepdefs {
     public void user_inputs_the_credentials() {
         // Write code here that turns the phrase above into concrete actions
 //        throw new io.cucumber.java.PendingException();
+        Assert.assertTrue(false);
     }
 
     @Then("System should let him login into it")
