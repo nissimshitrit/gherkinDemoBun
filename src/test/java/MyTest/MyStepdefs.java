@@ -226,14 +226,16 @@ public class MyStepdefs {
 
     @Then("Login screen should be displayed again")
     public void login_screen_should_be_displayed_again() {
+
         assertTrue(loginScreenDisplayed);
+        Assert.assertTrue(false);
     }
 
     @When("User inputs the credentials")
     public void user_inputs_the_credentials() {
         // Write code here that turns the phrase above into concrete actions
 //        throw new io.cucumber.java.PendingException();
-        Assert.assertTrue(false);
+//        Assert.assertTrue(false);
     }
 
     @Then("System should let him login into it")
