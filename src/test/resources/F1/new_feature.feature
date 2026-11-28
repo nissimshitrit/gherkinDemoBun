@@ -11,5 +11,5 @@ Feature: Application Login 2
 
   Scenario: Login screen is displayed
 	Given User is on the login screen
-	When User inputs the credentials
+	When df
 	Then Login screen should be displayed
