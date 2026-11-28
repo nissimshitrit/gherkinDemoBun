@@ -235,7 +235,7 @@ public class MyStepdefs {
     public void user_inputs_the_credentials() {
         // Write code here that turns the phrase above into concrete actions
 //        throw new io.cucumber.java.PendingException();
-//        Assert.assertTrue(false);
+        Assert.assertTrue(false);
     }
 
     @Then("System should let him login into it")
