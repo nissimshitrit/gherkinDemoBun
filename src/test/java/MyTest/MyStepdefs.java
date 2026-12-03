@@ -167,6 +167,12 @@ public class MyStepdefs {
         //throw new cucumber.api.PendingException();
     }
 
+    @When("User inputs the credentials again")
+    public void user_inputs_the_credentials_again() {
+        // Write code here that turns the phrase above into concrete actions
+//        throw new io.cucumber.java.PendingException();
+    }
+
     @Given("a")
     public void a() {
         // Write code here that turns the phrase above into concrete actions
@@ -207,6 +213,12 @@ public class MyStepdefs {
     public void d_a() {
         // Write code here that turns the phrase above into concrete actions
         //throw new cucumber.api.PendingException();
+    }
+
+    @Given("d c")
+    public void d_c() {
+        // Write code here that turns the phrase above into concrete actions
+//        throw new io.cucumber.java.PendingException();
     }
 
     @Given("User is on the login screen")
@@ -286,11 +298,11 @@ public class MyStepdefs {
         // Write code here that turns the phrase above into concrete actions
 //        throw new io.cucumber.java.PendingException();
     }
-    @Given("fuelle_Textfeld {string} {string} {string} {string} {string}")
-    public void fuelle_textfeld(String string, String string2, String string3, String string4, String string5) {
-        // Write code here that turns the phrase above into concrete actions
-//        throw new io.cucumber.java.PendingException();
-    }
+//    @Given("fuelle_Textfeld {string} {string} {string} {string} {string}")
+//    public void fuelle_textfeld(String string, String string2, String string3, String string4, String string5) {
+//        // Write code here that turns the phrase above into concrete actions
+////        throw new io.cucumber.java.PendingException();
+//    }
     @Given("fuelle_Textfeld {string} {string} {string} {string}")
     public void fuelle_textfeld(String string, String string2, String string3, String string4) {
         // Write code here that turns the phrase above into concrete actions
