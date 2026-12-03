@@ -294,7 +294,7 @@ public class MyStepdefs {
 //        throw new io.cucumber.java.PendingException();
     }
     @Given("Suche Betrieb Felder füllen und suchen {string} {string} {string} {string} {string} {string} {string}")
-    public void suche_betrieb_felder_füllen_und_suchen(String string, String string2, String string3, String string4, String string5, String string6, String string7) {
+    public void suche_betrieb_felder_fullen_und_suchen(String string, String string2, String string3, String string4, String string5, String string6, String string7) {
         // Write code here that turns the phrase above into concrete actions
 //        throw new io.cucumber.java.PendingException();
     }
